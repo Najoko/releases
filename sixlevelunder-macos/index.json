@@ -1,0 +1,5 @@
+{
+  "format": "njsigned1",
+  "payload": "{\n \"game\": \"sixlevelunder-macos\",\n \"versions\": [\n  {\n   \"date\": \"2026-12-14\",\n   \"file\": \"sixlevelunder-macos-0.0.7.njup\",\n   \"from\": \"0.0.6\",\n   \"sha256\": \"9384dc392b2bf1eb646ee56c32123395cbe9f15e0d1584d4c5a1c40800d4f690\",\n   \"size\": 16394284,\n   \"tag\": \"sixlevelunder-macos-v0.0.7\",\n   \"version\": \"0.0.7\"\n  }\n ]\n}",
+  "signature": "LX+gsDqL6KlUJITBGaV+iVCjsInurxtjnWqoNQdAr+87se24C9RMorSJDr81UMoIDol5BZ+MsDKz5qsnTCwde5wY6wbSXo5FgOp/8G+qRqfwNhLNP15nz2i68XLEZfLLEtX5zBwNjcEgjQyvw52NpzCYtR+wzXLdwtHu31J5ozjMk2E7ogtyGHWOrV4wQwFRi2ExX6BmzEY52AXOCD73pr9sfdwfcOkudccjotY7MOKwz62cvOvdoBXS2+s+kpbSPp8MBG2EBXWz8tHTLRs2lgl+WG9+dcAcBUOHh6hOilk/A6B+YBTonmPGPwig5JIO12Sx4LMGvyf1zZWHe0/t1FIRxE/OACHdVCB/cC+P+CaClv3fGs6AaO/m51Z6/GbCVVctcZJmLU3+hG7l2+tCBavisJcuCCxQD5ufGKfgYLs0jdkKvG0V7NUwJM1FVtTFUqy2UQ1OdDJ0t+6ybJEIj/0ZveQVETNbEvLj6HFI/04DgNFhRO/CWvRVbVxIP2bi"
+}
