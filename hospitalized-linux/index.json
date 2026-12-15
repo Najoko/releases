@@ -1,0 +1,5 @@
+{
+  "format": "njsigned1",
+  "payload": "{\n \"game\": \"hospitalized-linux\",\n \"versions\": [\n  {\n   \"date\": \"2026-12-15\",\n   \"file\": \"hospitalized-linux-0.3.1.njup\",\n   \"from\": \"0.3.0\",\n   \"sha256\": \"09df659139d6aed5979b35a11ddffc2cb96282df3d81878dc56d1df7b4aa7694\",\n   \"size\": 18584044,\n   \"tag\": \"hospitalized-linux-v0.3.1\",\n   \"version\": \"0.3.1\"\n  }\n ]\n}",
+  "signature": "E1MZvrcB0/wa+nX3VVtte9nlaHrk0g6LvgxGqXlqGbFxmru6AlZ1p52iAvw6Xp1B4Z+Yeirsthe+IqaZfnaSPvxTySVtT19JumIYLK4zyymkMkCtBkcjTnJvfTjsexH9Gszx89aqRnzYMvu2dFlYcYg/ATy2C2i8kmURQXMVyO/IejzOyCowCoRZcCBkrY1YQCkQK9En4vSSe1vJghATIRpsmExIUsxXmuqqToDirK8gCHEsGN7Wt1uv6DcRB6jkFZLaFJJMbnFG5Hh7MKVibhYloxjbvAexrBD/bHuvGUzzpniHMC45W4+mll4hxRR/VXQ8zLrKCt1W8x2YLJakMY5cBMb0h6rDGGyo15k2b+//qey47BAh7ERpB6vG+35XN3xp1TzGjIntxmEGFo+vulP6nOtkmouULSGJ5VcEkrc1IqDc3E2TWKBjABjnohcXfeb3uzbqznxi99EekGJuLzOH5xVdnKFUjgm+ToJxFOoAE7WQbRFeThMfGcyiEyg2"
+}
