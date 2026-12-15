@@ -1,0 +1,5 @@
+{
+  "format": "njsigned1",
+  "payload": "{\n \"game\": \"hospitalized-macos\",\n \"versions\": [\n  {\n   \"date\": \"2026-12-15\",\n   \"file\": \"hospitalized-macos-0.3.1.njup\",\n   \"from\": \"0.3.0\",\n   \"sha256\": \"60e10591a6041c49d2908cd8aaac078aaa84256d443ac6cf7d1d2a3ac77fb49c\",\n   \"size\": 29443820,\n   \"tag\": \"hospitalized-macos-v0.3.1\",\n   \"version\": \"0.3.1\"\n  }\n ]\n}",
+  "signature": "ygOancLRBdwR4FpvC2ysO9dePW2a9E5xMmix4Gg/gyDh5fN2U/bx4dE7rUyU7u4tsHs6ey5SVRyCPeFff5zWoTnRb44Hnx02eiY8txGJ9079KbklFBxp4GLFXTyFj97MOMh4KOM7VxmDOc3CWuX4TGzXXBTe0fORJZMj5W3nu9+u100UFQp7fLKECfwMOMY2s8CFnogHZYBZ5IWDeSO5Z3axsSWj7Yo0as8zYhIlmcPSgm7rHVBqMdJ9geQea3nSHsmp95WrasEIPQHCGTUjGD6t+KqenMFcQgIvg19sdBpdFLXj05wIwqA+pYmyOgceDacMGWFnISzhVI5qrf/ohONugvRyQzw9ihEp3k+y2tQGej/wXT1T7062tEClCvcJiSWSHbuBe/0zBgOey6tYKim1aC9VezIIRFj7wKS0mf9lK5itabbkbTyBgFciBS46u2ibGrw1RgT17aOCuJGi8L5yOhtP407NRQlbArujW6+Gsktj2MHSyVP2fhceP8F+"
+}
